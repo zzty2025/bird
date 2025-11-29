@@ -1,0 +1,43 @@
+{
+  "name": "angry-birds-game",
+  "version": "1.0.0",
+  "description": "一个基于HTML5 Canvas和JavaScript开发的愤怒的小鸟游戏",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server",
+    "dev": "npx live-server --port=8000",
+    "build": "echo 'No build process needed for vanilla JS'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "angry-birds",
+    "html5-game",
+    "canvas",
+    "javascript",
+    "physics-engine",
+    "2d-game"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/angry-birds.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/angry-birds/issues"
+  },
+  "homepage": "https://github.com/your-username/angry-birds#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

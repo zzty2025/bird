@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>愤怒的小鸟</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="1200" height="600"></canvas>
+        
+        <!-- 游戏UI -->
+        <div id="gameUI">
+            <div id="score">分数: <span id="scoreValue">0</span></div>
+            <div id="birds">小鸟: <span id="birdsValue">3</span></div>
+            <div id="level">关卡: <span id="levelValue">1</span></div>
+            <button id="restartBtn">重新开始</button>
+            <button id="pauseBtn">暂停</button>
+        </div>
+        
+        <!-- 主菜单 -->
+        <div id="mainMenu" class="menu">
+            <h1>愤怒的小鸟</h1>
+            <button id="startBtn">开始游戏</button>
+            <button id="levelSelectBtn">选择关卡</button>
+            <button id="settingsBtn">设置</button>
+        </div>
+        
+        <!-- 关卡选择 -->
+        <div id="levelSelect" class="menu hidden">
+            <h2>选择关卡</h2>
+            <div id="levelGrid"></div>
+            <button id="backBtn">返回</button>
+        </div>
+        
+        <!-- 游戏结束界面 -->
+        <div id="gameOver" class="menu hidden">
+            <h2 id="gameOverTitle">游戏结束</h2>
+            <div id="finalScore">最终分数: <span id="finalScoreValue">0</span></div>
+            <div id="stars"></div>
+            <button id="retryBtn">重试</button>
+            <button id="nextLevelBtn">下一关</button>
+            <button id="menuBtn">主菜单</button>
+        </div>
+    </div>
+    
+    <script src="js/utils/MathUtils.js"></script>
+    <script src="js/utils/Vector2D.js"></script>
+    <script src="js/physics/PhysicsEngine.js"></script>
+    <script src="js/physics/Collider.js"></script>
+    <script src="js/physics/RigidBody.js"></script>
+    <script src="js/gameobjects/GameObject.js"></script>
+    <script src="js/gameobjects/Bird.js"></script>
+    <script src="js/gameobjects/Pig.js"></script>
+    <script src="js/gameobjects/Obstacle.js"></script>
+    <script src="js/gameobjects/Slingshot.js"></script>
+    <script src="js/levels/Level.js"></script>
+    <script src="js/levels/LevelManager.js"></script>
+    <script src="js/audio/AudioManager.js"></script>
+    <script src="js/particles/ParticleSystem.js"></script>
+    <script src="js/input/InputManager.js"></script>
+    <script src="js/ui/UIManager.js"></script>
+    <script src="js/Game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
